@@ -195,18 +195,22 @@ A collection of certifications and achievements reflecting my continuous learnin
 ## 📄 Resume
 
 
+
 ## 📄 Resume
 
 Explore my educational background, technical skills, certifications, and project experience.
 
 <p>
-  <a href="./Resume.pdf">
+  <a href="./Certificates/Resume.pdf">
     <img src="https://img.shields.io/badge/View%20Resume-0969DA?style=for-the-badge&logo=googledocs&logoColor=white" alt="View Resume"/>
   </a>
-  <a href="https://raw.githubusercontent.com/haitikgadhiya/haitikgadhiya/Certificates/Resume.pdf">
+  <a href="https://raw.githubusercontent.com/haitikgadhiya/haitikgadhiya/main/Certificates/Resume.pdf">
     <img src="https://img.shields.io/badge/Download%20PDF-30363D?style=for-the-badge" alt="Download Resume"/>
   </a>
 </p>
+
+---
+
 
   
 <!-- ==================== CURRENT FOCUS ==================== -->
