@@ -197,13 +197,13 @@ A collection of certifications and achievements reflecting my continuous learnin
 Explore my educational background, technical skills, certifications, and project experience through my professional resume.
 
 <p>
-  <a href="./Resume.pdf">
+  <a href="[./Resume.pdf](https://github.com/haitikgadhiya/haitikgadhiya/blob/1855e02c5cb53b828920e825827ec343e3982f2a/Certificates/Resume.pdf)">
     <img
       src="https://img.shields.io/badge/View%20Resume-0969DA?style=for-the-badge&logo=googledocs&logoColor=white"
       alt="View Resume"
     />
   </a>
-  <a href="https://raw.githubusercontent.com/haitikgadhiya/haitikgadhiya/main/Resume.pdf">
+  <a href="[https://github.com/haitikgadhiya/haitikgadhiya/blob/1855e02c5cb53b828920e825827ec343e3982f2a/Certificates/Resume.pdf](https://github.com/haitikgadhiya/haitikgadhiya/blob/1855e02c5cb53b828920e825827ec343e3982f2a/Certificates/Resume.pdf)">
     <img
       src="https://img.shields.io/badge/Download%20PDF-30363D?style=for-the-badge"
       alt="Download Resume"
