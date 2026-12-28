@@ -143,7 +143,7 @@ A collection of certifications and achievements reflecting my continuous learnin
 | 04 | **Yuva AI for All** | Artificial Intelligence | [🔗 View](./Certificates/Yuva%20AI%20for%20All.pdf) |
 | 05 | **Prompt Engineering** | Generative AI | [🔗 View](./Certificates/Prompt%20Engineering.pdf) |
 | 06 | **JIRA** | Project Management | [🔗 View](./Certificates/Coursera%20JIRA.pdf) |
-| 07 | **Deloitte Certificate** | Professional Development | [🔗 View](Certificates/Deloitt's Certificate.pdf) |
+| 07 | **Deloitte Certificate** | Professional Development | [🔗 View]([./Certificates/Deloitte%27s%20Certificate.pdf](https://github.com/haitikgadhiya/haitikgadhiya/blob/25845e5b34f2fcdc8c033ae6bd25defc7e4065bb/Certificates/Deloitt's%20Certificate.pdf)) |
 | 08 | **Team Dried Up** | Achievement | [🔗 View](./Certificates/Haitik%20Gadhiya_Team%20Dried%20Up.pdf) |
 
 <!-- ==================== GITHUB DASHBOARD ==================== -->
