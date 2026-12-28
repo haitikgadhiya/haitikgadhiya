@@ -88,7 +88,7 @@ My interests include machine learning, deep learning, data analytics, software e
 
 ---
 
-## 📜 Certifications & Achievements
+## 📜 Certifications
 
 | Certificate Name | Category | Link |
 | :--- | :--- | :---: |
@@ -103,18 +103,54 @@ My interests include machine learning, deep learning, data analytics, software e
 
 ---
 
+<h2 align="center">📊 GitHub Dashboard</h2>
+
+<div align="center">
+
+  <img src="https://streak-stats.demolab.com/?user=haitikgadhiya&theme=tokyonight&hide_border=true" width="75%" alt="GitHub Contribution Streak"/>
+
+</div>
+
+<br/>
+
+<table align="center">
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=haitikgadhiya&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" width="100%" alt="GitHub Statistics"/>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=haitikgadhiya&layout=compact&theme=tokyonight&hide_border=true" width="100%" alt="Most Used Languages"/>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=haitikgadhiya&theme=tokyonight" width="100%" alt="GitHub Profile Summary"/>
+    </td>
+  </tr>
+</table>
+
+---
+
+<h2 align="center">📈 Contribution Activity</h2>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=haitikgadhiya&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity"/>
+</p>
+
+---
+
 ## 📄 Resume
 
 Interested in my professional journey? Explore my educational background, technical skills, certifications, and project experience through my resume.
 
-<!-- Upload Resume.pdf to your profile repository and remove the comment markers to enable the buttons.
+<!-- Upload Resume.pdf to your profile repository before enabling these buttons.
 
 <p>
   <a href="./Resume.pdf">
     <img src="https://img.shields.io/badge/View%20Resume-00A8FF?style=for-the-badge&logo=googledocs&logoColor=white"/>
   </a>
   <a href="https://raw.githubusercontent.com/haitikgadhiya/haitikgadhiya/main/Resume.pdf">
-    <img src="https://img.shields.io/badge/Download%20Resume-0077B5?style=for-the-badge"/>
+    <img src="https://img.shields.io/badge/Download%20Resume-0077B5?style=for-the-badge&logo=readthedocs&logoColor=white"/>
   </a>
 </p>
 
@@ -129,7 +165,7 @@ Interested in my professional journey? Explore my educational background, techni
 
   <br/>
 
-  - Artificial Intelligence & Emerging Technologies
+  - Artificial Intelligence & emerging technologies
   - Machine Learning & Deep Learning
   - Full-Stack Web Development
   - Data Analysis & Visualization
