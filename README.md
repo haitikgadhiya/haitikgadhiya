@@ -196,10 +196,6 @@ A collection of certifications and achievements reflecting my continuous learnin
 
 Explore my educational background, technical skills, certifications, and project experience through my professional resume.
 
-<!--
-Upload your Resume.pdf to the root of your profile repository.
-Then remove these comment markers to activate the buttons.
-
 <p>
   <a href="./Resume.pdf">
     <img
