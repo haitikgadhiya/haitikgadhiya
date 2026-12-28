@@ -115,9 +115,7 @@ My interests include machine learning, deep learning, data analytics, software e
 
 <table align="center">
   <tr>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=haitikgadhiya&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" width="100%" alt="GitHub Statistics"/>
-    </td>
+  
     <td width="50%" align="center">
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=haitikgadhiya&layout=compact&theme=tokyonight&hide_border=true" width="100%" alt="Most Used Languages"/>
     </td>
