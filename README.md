@@ -103,41 +103,41 @@ My interests include machine learning, deep learning, data analytics, software e
 
 ---
 
+
+---
+
 <h2 align="center">📊 GitHub Dashboard</h2>
 
-<div align="center">
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=haitikgadhiya&theme=tokyonight&hide_border=true"
+    width="75%"
+    alt="GitHub Contribution Streak"
+  />
+</p>
 
-  <img src="https://streak-stats.demolab.com/?user=haitikgadhiya&theme=tokyonight&hide_border=true" width="75%" alt="GitHub Contribution Streak"/>
-
-</div>
-
-<br/>
-
-<table align="center">
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=haitikgadhiya&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" width="100%" alt="GitHub Statistics"/>
-    </td>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=haitikgadhiya&layout=compact&theme=tokyonight&hide_border=true" width="100%" alt="Most Used Languages"/>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=haitikgadhiya&theme=tokyonight" width="100%" alt="GitHub Profile Summary"/>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=haitikgadhiya&theme=tokyonight"
+    width="100%"
+    alt="GitHub Profile Summary"
+  />
+</p>
 
 ---
 
 <h2 align="center">📈 Contribution Activity</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=haitikgadhiya&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity"/>
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=haitikgadhiya&theme=tokyo-night&hide_border=true&area=true"
+    width="100%"
+    alt="GitHub Contribution Activity"
+  />
 </p>
 
 ---
+
 
 ## 📄 Resume
 
